@@ -1,5 +1,7 @@
 # 妖匣（Yaoxia）
 
+> **English:** Android app isolation for dhizuku / shevery / shizuku.
+
 > 适配 **dhizuku / shevery / shizuku** 三种权限来源的 Android 应用隔离工具。
 > 目标：用一层统一兼容层，做出「把应用关进独立空间」的沙盒体验。
 
